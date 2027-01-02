@@ -179,8 +179,8 @@ packages:
   '@types/node@22.20.8':
     resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
 
-  ansis@4.6.0:
-    resolution: {integrity: sha512-wz6SzXjMHELF8Q0dvMj3HKSRvnOxFwE91kH2BSgAf3ogDujfsjCdwUAsMfKtFonIIH8zSJHJXjeeDeyBkUP5ZQ==}
+  ansis@4.6.2:
+    resolution: {integrity: sha512-6trINiWJ9ihLLBlRggiE7HRXYA9zHwjHuDiyeP7c6B1epqi5qRISfQ6E8DzVwM/TMl+MiqHIcKllX/SXwmBR4Q==}
     engines: {node: '>=14'}
 
   cac@7.1.1:
@@ -357,7 +357,7 @@ snapshots:
     dependencies:
       undici-types: 6.21.0
 
-  ansis@4.6.0: {}
+  ansis@4.6.2: {}
 
   cac@7.1.1: {}
 
@@ -418,7 +418,7 @@ snapshots:
 
   sponsorkit@17.1.1:
     dependencies:
-      ansis: 4.6.0
+      ansis: 4.6.2
       cac: 7.1.1
       consola: 3.4.2
       dotenv: 17.4.2
